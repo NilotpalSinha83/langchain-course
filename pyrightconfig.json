@@ -1,0 +1,8 @@
+{
+  "executionEnvironments": [
+    {
+      "root": "search-agent",
+      "extraPaths": ["search-agent/.venv/Lib/site-packages"]
+    }
+  ]
+}
